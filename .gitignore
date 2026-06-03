@@ -1,0 +1,13 @@
+.claude
+.codex
+.omc
+.omx
+
+
+.venv/
+.models/          # embedding 模型缓存(随安装预置/迁移拷贝,不入 git)
+__pycache__/
+*.pyc
+*.egg-info/
+data/
+dist             # bundle.sh 离线包产物

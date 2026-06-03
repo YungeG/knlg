@@ -1,0 +1,5 @@
+# knlg 配置(gen-docs 各命令用 --config 指定)。详见 README.md §5。
+gen_model: claude-haiku-4-5-20251001   # 生成/审校模型;质量优先可换 claude-opus-4-8
+doc_language: 中文                      # 生成文档语言
+min_children_for_overview: 2           # 子系统成"子总览"的最小子项数
+max_unit_files: 25                     # 单元文件数超此 → 过大告警
